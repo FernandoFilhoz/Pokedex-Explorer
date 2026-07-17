@@ -1,0 +1,265 @@
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:"Segoe UI",sans-serif;
+
+}
+
+body{
+
+    min-height:100vh;
+
+    display:flex;
+    justify-content:center;
+    align-items:center;
+
+    background:linear-gradient(135deg,#0f172a,#1e293b);
+
+    padding:40px;
+
+}
+
+/*==============================*/
+
+.container{
+
+    width:100%;
+    max-width:420px;
+
+}
+
+/*==============================*/
+
+h1{
+
+    color:white;
+
+    text-align:center;
+
+    margin-bottom:25px;
+
+    font-size:2.2rem;
+
+    letter-spacing:1px;
+
+}
+
+/*==============================*/
+
+.search{
+
+    display:flex;
+
+    gap:10px;
+
+    margin-bottom:25px;
+
+}
+
+.search input{
+
+    flex:1;
+
+    border:none;
+
+    outline:none;
+
+    padding:14px;
+
+    border-radius:15px;
+
+    font-size:16px;
+
+    background:#e2e8f0;
+
+}
+
+.search button{
+
+    border:none;
+
+    padding:14px 22px;
+
+    border-radius:15px;
+
+    background:#2563eb;
+
+    color:white;
+
+    cursor:pointer;
+
+    font-weight:bold;
+
+    transition:.3s;
+
+}
+
+.search button:hover{
+
+    background:#1d4ed8;
+
+    transform:translateY(-2px);
+
+}
+
+/*==============================*/
+
+.pokemon-card{
+
+    background:white;
+
+    border-radius:30px;
+
+    padding:30px;
+
+    box-shadow:
+
+    0 15px 40px rgba(0,0,0,.35);
+
+    animation:fade .5s;
+
+}
+
+/*==============================*/
+
+#pokemon-img{
+
+    width:220px;
+
+    height:220px;
+
+    display:block;
+
+    margin:auto;
+
+    image-rendering:pixelated;
+
+    animation:float 3s ease-in-out infinite;
+
+}
+
+/*==============================*/
+
+#pokemon-name{
+
+    text-align:center;
+
+    margin-top:10px;
+
+    font-size:2rem;
+
+    color:#1e293b;
+
+}
+
+#pokemon-id{
+
+    text-align:center;
+
+    color:#64748b;
+
+    font-size:18px;
+
+    margin-bottom:25px;
+
+}
+
+/*==============================*/
+
+.pokemon-info{
+
+    display:flex;
+
+    flex-direction:column;
+
+    gap:12px;
+
+}
+
+.info-card{
+
+    background:#f1f5f9;
+
+    padding:16px;
+
+    border-radius:15px;
+
+    font-size:17px;
+
+    font-weight:600;
+
+    color:#334155;
+
+    transition:.3s;
+
+}
+
+.info-card:hover{
+
+    transform:translateX(5px);
+
+}
+
+/*==============================*/
+
+@keyframes float{
+
+    0%{
+
+        transform:translateY(0);
+
+    }
+
+    50%{
+
+        transform:translateY(-8px);
+
+    }
+
+    100%{
+
+        transform:translateY(0);
+
+    }
+
+}
+
+@keyframes fade{
+
+    from{
+
+        opacity:0;
+
+        transform:translateY(20px);
+
+    }
+
+    to{
+
+        opacity:1;
+
+        transform:translateY(0);
+
+    }
+
+}
+
+/*==============================*/
+
+@media(max-width:500px){
+
+    .search{
+
+        flex-direction:column;
+
+    }
+
+    .search button{
+
+        width:100%;
+
+    }
+
+}
